@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#DED9D6">
+<meta name="description" content="若葉 りん的個人小房間">
+<title>若葉 りん — my little room</title>
+<style>
+:root{--paper:#DED9D6;--ink:#343b35;--muted:#858d82;--green:#879b88;--line:#dfe4da;--white:#fffefa;--lilac:#c9c1d9;--shadow:0 12px 34px #53604b12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;letter-spacing:.035em;line-height:1.85}
+button,input,textarea{font:inherit}button{cursor:pointer}.ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.leaf{position:absolute;top:-12vh;width:9px;height:18px;border-radius:100% 0 100% 0;background:#a7b8a0;opacity:.34;animation:fall linear infinite}.leaf:nth-child(1){left:8%;animation-duration:19s;animation-delay:-7s}.leaf:nth-child(2){left:24%;animation-duration:23s;animation-delay:-14s;transform:scale(.7)}.leaf:nth-child(3){left:49%;animation-duration:21s;animation-delay:-3s;transform:scale(1.2)}.leaf:nth-child(4){left:72%;animation-duration:25s;animation-delay:-17s}.leaf:nth-child(5){left:91%;animation-duration:20s;animation-delay:-10s;transform:scale(.8)}@keyframes fall{0%{translate:0 -10vh;rotate:0deg}50%{translate:35px 55vh;rotate:160deg}100%{translate:-15px 115vh;rotate:340deg}}
+.topbar{position:sticky;top:0;z-index:5;background:#DED9D6ed;backdrop-filter:blur(14px);border-bottom:1px solid #dfe4daaa}.nav{width:min(100% - 30px,760px);margin:auto;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:8px}.brand{font-family:"Noto Serif TC",serif;font-size:14px;letter-spacing:.13em}.navtools{display:flex;gap:7px}.smallbtn,.backbtn,.soundbtn,.editbtn{border:1px solid var(--line);border-radius:99px;padding:7px 12px;background:#fffefa;color:#657364;font-size:11px}.wrap{position:relative;z-index:1;width:min(100% - 30px,700px);margin:auto}.hero{text-align:center;padding:56px 0 28px}.eyebrow{font-size:10px;letter-spacing:.28em;color:var(--green);text-transform:uppercase}.avatar{width:98px;height:98px;margin:18px auto 15px;border-radius:50%;border:1px solid var(--line);background:linear-gradient(145deg,#e6e9df,#f5eee8);display:grid;place-items:center;color:#8c9d8a;font-family:Georgia,serif;font-size:28px;overflow:hidden;box-shadow:var(--shadow)}.avatar img{width:100%;height:100%;object-fit:cover}.hero h1{font-family:"Noto Serif TC",serif;font-size:clamp(30px,8vw,42px);font-weight:400;letter-spacing:.12em;margin:0}.roman{font-family:Georgia,serif;color:#98a18f;font-size:11px;letter-spacing:.25em;margin-top:5px}.introline{font-family:"Noto Serif TC",serif;font-size:13px;color:#737d70;margin:18px auto 0;max-width:330px}.hero-actions{display:flex;justify-content:center;gap:8px;margin-top:20px;flex-wrap:wrap}
+.section-kicker{text-align:center;color:#9aa493;font-size:10px;letter-spacing:.25em;margin:23px 0 12px}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:0 auto 34px}.tile{appearance:none;text-align:left;border:1px solid var(--line);border-radius:16px;background:#fffefa;padding:17px 15px;min-height:112px;box-shadow:0 5px 20px #53604b08;transition:transform .2s,border-color .2s}.tile:active{transform:scale(.98)}.tile .symbol{font-size:20px;color:#93a28e}.tile h2{font-family:"Noto Serif TC",serif;font-size:15px;font-weight:400;margin:6px 0 1px;letter-spacing:.08em}.tile p{font-size:10px;color:var(--muted);margin:0}.tile .arrow{float:right;color:#aab4a5}.quote{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 10px;text-align:center;font-family:"Noto Serif TC",serif;font-size:13px;color:#7d897b;margin:8px 0 35px}.footer{text-align:center;color:#a0a69b;font-size:10px;padding:8px 0 35px;letter-spacing:.12em}
+.page{display:none;padding:25px 0 42px;min-height:70vh}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.pagehead{text-align:center;padding:18px 0 24px}.pagehead .eyebrow{margin-bottom:8px}.pagehead h1{font-family:"Noto Serif TC",serif;font-weight:400;font-size:27px;letter-spacing:.12em;margin:0}.pagehead p{font-size:11px;color:var(--muted);margin:7px 0 0}.paper-card{background:#fffefa;border:1px solid var(--line);border-radius:17px;padding:20px;margin-bottom:13px;box-shadow:var(--shadow)}.paper-card h3{font-family:"Noto Serif TC",serif;font-size:16px;font-weight:400;margin:0 0 8px}.paper-card p{font-size:13px;color:#667064;white-space:pre-wrap;margin:0}.taglist{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}.tag{font-size:10px;color:#71816f;background:#edf1e9;padding:5px 10px;border-radius:99px}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.photo{border-radius:13px;overflow:hidden;background:#e9ece4;aspect-ratio:1/1;border:1px solid var(--line)}.photo img{width:100%;height:100%;object-fit:cover}.photo-cap{font-size:10px;color:var(--muted);padding:5px 2px}.empty{padding:28px;text-align:center;color:#9aa493;font-size:12px;border:1px dashed #cbd4c7;border-radius:14px}
+.editor{display:none;padding:20px 0 45px}.editor.active{display:block}.editor h2{font-family:"Noto Serif TC",serif;font-weight:400;font-size:23px}.field{margin:13px 0}.field label{display:block;font-size:11px;color:#71816f;margin-bottom:5px}.field input,.field textarea{width:100%;border:1px solid var(--line);background:#fffefa;border-radius:11px;padding:11px 12px;color:var(--ink);font-size:13px;outline:none}.field textarea{min-height:105px;resize:vertical}.editor-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.primary{background:#829681;color:white;border:0;border-radius:99px;padding:10px 17px;font-size:12px}.secondary{background:#fffefa;color:#657364;border:1px solid var(--line);border-radius:99px;padding:10px 15px;font-size:12px}.notice{font-size:10px;color:#929b8d;line-height:1.7}.photo-row{display:flex;gap:9px;align-items:center;margin:9px 0;padding:9px;background:#fffefa;border:1px solid var(--line);border-radius:12px}.photo-row img{width:54px;height:54px;object-fit:cover;border-radius:8px}.photo-row input{min-width:0;flex:1}.danger{color:#a56d68;border:1px solid #ead7d3;background:#fffafa;border-radius:99px;padding:6px 10px;font-size:10px}
+.music-card{background:#fffefaad;border:1px solid #d4cec9;border-radius:17px;padding:16px;margin:0 auto 30px;max-width:440px;box-shadow:0 5px 20px #53604b08}.music-heading{display:flex;align-items:center;gap:10px;margin-bottom:12px}.music-heading h2{font-family:"Noto Serif TC",serif;font-size:15px;font-weight:400;margin:0}.music-heading p{font-size:10px;color:var(--muted);margin:1px 0 0}.music-note{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#eee9e5;color:#8c817c;font-size:17px}.volume-mini{width:64px;height:22px;accent-color:#879b88;vertical-align:middle}.soundbtn{white-space:nowrap;width:32px;height:32px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:15px;line-height:1}.music-control{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:78px}.music-credit{font-size:8px;line-height:1.1;color:#8c817c;white-space:nowrap;letter-spacing:.1px}
+.music-credit{text-decoration:none}.music-credit:active,.music-credit:hover{text-decoration:underline}.youtube-music-panel{position:fixed;top:68px;right:max(12px,calc((100vw - 760px)/2));z-index:30;width:min(340px,calc(100vw - 24px));padding:10px;background:#fffefa;border:1px solid #d4cec9;border-radius:14px;box-shadow:0 8px 28px #53604b20}.youtube-frame-wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:9px;background:#eee9e5}.youtube-frame-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.youtube-panel-credit{display:block;margin-top:8px;text-align:center;font-size:10px;color:#8c817c;text-decoration:none}.youtube-panel-credit:hover{text-decoration:underline}
+@media(min-width:600px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:125px}.hero{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){.leaf{animation:none}.page{animation:none}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i class="leaf"></i><i class="leaf"></i><i class="leaf"></i><i class="leaf"></i><i class="leaf"></i></div>
+<header class="topbar"><div class="nav"><button class="smallbtn" onclick="goHome()">若葉りん</button><div class="navtools"><div class="music-control"><button class="soundbtn" id="soundBtn" onclick="toggleSound()" aria-label="播放背景音樂" title="播放背景音樂" aria-pressed="false">♫</button><a class="music-credit" href="https://youtu.be/CKhLVPQ4Xhk" target="_blank" rel="noopener noreferrer">夢の彼方 · YouTube ↗</a></div><button class="editbtn" onclick="openEditor()">✎ 編輯</button></div></div></header>
+<div id="youtubeMusicPanel" class="youtube-music-panel" hidden aria-label="YouTube 官方音樂播放器">
+  <div class="youtube-frame-wrap" id="youtubeFrameWrap"></div>
+  <a class="youtube-panel-credit" href="https://youtu.be/CKhLVPQ4Xhk" target="_blank" rel="noopener noreferrer">夢の彼方 · HYPNOSISMIC -D.R.B- (Division All Stars)　原曲影片 ↗</a>
+</div>
+<main class="wrap">
+<section id="home">
+  <div class="hero">
+    <div class="eyebrow">WELCOME TO MY LITTLE ROOM</div>
+    <div class="avatar" id="avatar"><img src="avatar.png" alt="若葉りん的頭像"></div>
+    <h1 id="displayName">若葉りん</h1><div class="roman" id="displaySub">WAKABA RIN</div>
+    <p class="introline" id="displayLine">夢野くんが大好きです。</p>
+    <div class="hero-actions"><button class="secondary" onclick="openPage('about')">關於我　↗</button><button class="secondary" onclick="openPage('gallery')">夢圖集中地　↗</button></div>
+  </div>
+
+  <div class="section-kicker">EXPLORE MY ROOM</div>
+  <div class="tiles">
+    <button class="tile" onclick="openPage('about')"><span class="arrow">↗</span><div class="symbol">⌂</div><h2>個人介紹</h2><p>About me</p></button>
+    <button class="tile" onclick="openPage('likes')"><span class="arrow">↗</span><div class="symbol">♡</div><h2>坑單&推角</h2><p>Fandoms & favorites</p></button>
+    <button class="tile" onclick="openPage('characters')"><span class="arrow">↗</span><div class="symbol">✧</div><h2>其他動漫</h2><p>Other anime</p></button>
+    <button class="tile" onclick="openPage('dream')"><span class="arrow">↗</span><div class="symbol">☾</div><h2>夢向介紹</h2><p>My dream world</p></button>
+    <button class="tile" onclick="openPage('gallery')"><span class="arrow">↗</span><div class="symbol">▧</div><h2>夢圖集中地</h2><p>Dream art collection</p></button>
+  </div>
+  <div class="quote" id="displayQuote">「今日も、好きなものに囲まれて。」</div>
+</section>
+<section id="detailPage" class="page">
+  <button class="backbtn" onclick="goHome()">← 回到首頁</button>
+  <div class="pagehead"><div class="eyebrow" id="pageEyebrow">MY PROFILE</div><h1 id="pageTitle">個人介紹</h1><p id="pageSubtitle">A little about me</p></div>
+  <div id="pageContent"></div>
+</section>
+<section id="editor" class="editor">
+  <button class="backbtn" onclick="closeEditor()">← 返回網站</button>
+  <h2>我的網站管理室</h2>
+  <p class="notice">在這裡修改文字、介紹與照片。按下「儲存變更」後，這台手機的瀏覽器會記住你的修改。</p>
+  <div class="paper-card">
+    <h3>首頁設定</h3>
+    <div class="field"><label>顯示暱稱</label><input id="eName"></div>
+    <div class="field"><label>英文／羅馬字</label><input id="eSub"></div>
+    <div class="field"><label>首頁短句</label><textarea id="eLine"></textarea></div>
+    <div class="field"><label>首頁小語</label><input id="eQuote"></div>
+    <div class="field"><label>頭像圖片（選填）</label><input id="eAvatar" type="file" accept="image/*"></div>
+  </div>
+  <div class="paper-card"><h3>各介紹頁內容</h3><div id="editSections"></div></div>
+  <div class="paper-card">
+    <h3>夢圖集中地</h3>
+    <p class="notice">選擇手機裡的照片即可加入收藏。照片會存在這台裝置的瀏覽器中。</p>
+    <div class="field"><label>新增照片</label><input id="ePhotos" type="file" accept="image/*" multiple></div>
+    <div id="photoManager"></div>
+  </div>
+  <div class="editor-actions"><button class="primary" onclick="saveEditor()">儲存變更</button><button class="secondary" onclick="resetData()">恢復初始範本</button></div>
+  <p class="notice" style="margin-top:13px">小提醒：目前是免伺服器的個人版管理功能。儲存資料只會留在目前這台手機／瀏覽器；若清除瀏覽器資料或換裝置，內容不會自動同步。公開網站的訪客不會看到你的編輯按鈕。</p>
+</section>
+<footer class="footer">WAKABA RIN　·　MY LITTLE ROOM</footer>
+</main>
+
+<script>
+const defaults={
+ name:"若葉りん",sub:"WAKABA RIN",line:"夢野くんが大好きです。",quote:"「今日も、好きなものに囲まれて。」",avatar:"avatar.png",
+ pages:{
+  about:{title:"個人介紹",en:"ABOUT ME",subtitle:"A little about me",blocks:[{heading:"はじめまして",body:"你好，這裡是若葉 りん。\\n喜歡安靜地記錄生活，也喜歡把日常裡的小小心動收藏起來。\\n\\n這裡是我的個人空間，歡迎慢慢逛逛。"}]},
+  likes:{title:"坑單&推角",en:"FANDOMS & FAVORITES",subtitle:"Things I love",blocks:[{heading:"喜歡的事物",body:"喜歡日系美學、音樂、插畫，以及帶有故事感的角色。\\n也喜歡紫色、植物、星空與細膩的文字。"}]},
+  characters:{title:"其他動漫",en:"OTHER ANIME",subtitle:"Characters and stories I enjoy",blocks:[{heading:"角色收藏",body:"在這裡記錄喜歡的角色、作品與讓我心動的瞬間。\\n\\n角色名稱、作品名稱與喜歡的理由，都可以在編輯區自由修改。"}]},
+  dream:{title:"夢向介紹",en:"MY DREAM WORLD",subtitle:"A world of my own",blocks:[{heading:"關於夢向",body:"這裡收藏我的夢向設定、相遇故事與珍惜的片段。\\n\\n可以慢慢補上角色介紹、關係設定、紀念日與故事。"}]},
+  gallery:{title:"夢圖集中地",en:"DREAM ART COLLECTION",subtitle:"Little pieces of my dream world",blocks:[{heading:"日常相簿",body:"把想留下的畫面，放進這個小小相簿。"}]}
+ },photos:[]
+};
+let data=loadData();
+function loadData(){try{const v=JSON.parse(localStorage.getItem("wakabaRinSiteV2"));if(!v)return structuredClone(defaults);const merged={...structuredClone(defaults),...v,pages:{...structuredClone(defaults.pages),...(v.pages||{})}};if(!merged.name||merged.name==="若葉 りん")merged.name="若葉りん";if(!merged.line||merged.line==="在喜歡的事物裡，慢慢收集生活的碎片。")merged.line="夢野くんが大好きです。";if(!merged.avatar)merged.avatar="avatar.png";const old={likes:"喜好與推",characters:"喜愛角色",gallery:"照片收藏"};for(const [key,label] of Object.entries(old)){if(merged.pages[key]?.title===label)merged.pages[key].title=defaults.pages[key].title;}return merged}catch(e){return structuredClone(defaults)}}
+function persist(){try{localStorage.setItem("wakabaRinSiteV2",JSON.stringify(data));return true}catch(e){alert("儲存空間可能不足，請減少照片數量或選擇較小的圖片。");return false}}
+function escapeHTML(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderHome(){document.getElementById("displayName").textContent=data.name;document.getElementById("displaySub").textContent=data.sub;document.getElementById("displayLine").textContent=data.line;document.getElementById("displayQuote").textContent=data.quote;const a=document.getElementById("avatar");a.innerHTML=data.avatar?`<img src="${data.avatar}" alt="頭像">`:"りん"}
+function openPage(key){const p=data.pages[key];if(!p)return;document.getElementById("home").style.display="none";document.getElementById("editor").classList.remove("active");const d=document.getElementById("detailPage");d.classList.add("active");document.getElementById("pageEyebrow").textContent=p.en;document.getElementById("pageTitle").textContent=p.title;document.getElementById("pageSubtitle").textContent=p.subtitle||"";const c=document.getElementById("pageContent");c.innerHTML="";
+ if(key==="gallery"){if(!data.photos.length)c.innerHTML='<div class="empty">相簿還沒有照片。點選右上角「編輯」，就能加入自己的收藏。</div>';else{const g=document.createElement("div");g.className="gallery";data.photos.forEach(ph=>{const wrap=document.createElement("div");const im=document.createElement("div");im.className="photo";const img=document.createElement("img");img.src=ph.src;img.alt=ph.caption||"收藏照片";im.appendChild(img);const cap=document.createElement("div");cap.className="photo-cap";cap.textContent=ph.caption||"memory";wrap.append(im,cap);g.appendChild(wrap)});c.appendChild(g)}}
+ (p.blocks||[]).forEach(b=>{const card=document.createElement("article");card.className="paper-card";const h=document.createElement("h3");h.textContent=b.heading;const para=document.createElement("p");para.textContent=b.body;card.append(h,para);if(b.tags){const tags=document.createElement("div");tags.className="taglist";b.tags.split(/[,，、]/).filter(Boolean).forEach(t=>{const s=document.createElement("span");s.className="tag";s.textContent=t.trim();tags.appendChild(s)});card.appendChild(tags)}c.appendChild(card)})}
+function goHome(){document.getElementById("detailPage").classList.remove("active");document.getElementById("editor").classList.remove("active");document.getElementById("home").style.display="block";window.scrollTo({top:0,behavior:"smooth"})}
+function openEditor(){document.getElementById("home").style.display="none";document.getElementById("detailPage").classList.remove("active");document.getElementById("editor").classList.add("active");fillEditor();window.scrollTo(0,0)}
+function closeEditor(){goHome()}
+function fillEditor(){document.getElementById("eName").value=data.name;document.getElementById("eSub").value=data.sub;document.getElementById("eLine").value=data.line;document.getElementById("eQuote").value=data.quote;
+ const root=document.getElementById("editSections");root.innerHTML="";Object.entries(data.pages).forEach(([key,p])=>{const box=document.createElement("div");box.className="field";box.innerHTML=`<label>${escapeHTML(p.title)}｜頁面標題</label><input data-key="${key}" data-field="title" value="${escapeHTML(p.title)}"><label style="margin-top:8px">英文小標</label><input data-key="${key}" data-field="en" value="${escapeHTML(p.en)}"><label style="margin-top:8px">頁面簡介</label><input data-key="${key}" data-field="subtitle" value="${escapeHTML(p.subtitle||"")}">`;
+ (p.blocks||[]).forEach((b,i)=>{box.innerHTML+=`<label style="margin-top:8px">內容標題 ${i+1}</label><input data-key="${key}" data-index="${i}" data-block="heading" value="${escapeHTML(b.heading)}"><label style="margin-top:8px">介紹文字 ${i+1}</label><textarea data-key="${key}" data-index="${i}" data-block="body">${escapeHTML(b.body)}</textarea>`});root.appendChild(box)});
+ const pm=document.getElementById("photoManager");pm.innerHTML="";data.photos.forEach((ph,i)=>{const row=document.createElement("div");row.className="photo-row";row.innerHTML=`<img src="${ph.src}" alt=""><input aria-label="照片說明" data-photo-caption="${i}" value="${escapeHTML(ph.caption||"memory")}" placeholder="照片說明"><button class="danger" onclick="removePhoto(${i})">刪除</button>`;pm.appendChild(row)})}
+async function fileToData(file,max=1100){return new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const scale=Math.min(1,max/Math.max(im.width,im.height));const cv=document.createElement("canvas");cv.width=Math.round(im.width*scale);cv.height=Math.round(im.height*scale);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);resolve(cv.toDataURL("image/jpeg",.78))};im.onerror=reject;im.src=fr.result};fr.onerror=reject;fr.readAsDataURL(file)})}
+async function saveEditor(){data.name=document.getElementById("eName").value.trim()||"若葉 りん";data.sub=document.getElementById("eSub").value;data.line=document.getElementById("eLine").value;data.quote=document.getElementById("eQuote").value;
+ document.querySelectorAll("[data-field]").forEach(el=>{data.pages[el.dataset.key][el.dataset.field]=el.value});
+ document.querySelectorAll("[data-block]").forEach(el=>{data.pages[el.dataset.key].blocks[Number(el.dataset.index)][el.dataset.block]=el.value});
+ document.querySelectorAll("[data-photo-caption]").forEach(el=>{data.photos[Number(el.dataset.photoCaption)].caption=el.value});
+ const av=document.getElementById("eAvatar").files[0];if(av){try{data.avatar=await fileToData(av,500)}catch(e){alert("頭像讀取失敗");return}}
+ const files=[...document.getElementById("ePhotos").files];for(const f of files){try{data.photos.push({src:await fileToData(f,1000),caption:f.name.replace(/\.[^.]+$/,"")})}catch(e){}}
+ if(persist()){renderHome();alert("已儲存！這台手機的網站內容已更新。");fillEditor()}
+}
+function removePhoto(i){data.photos.splice(i,1);fillEditor()}
+function resetData(){if(!confirm("確定恢復初始範本？目前修改的文字與照片會清除。"))return;data=structuredClone(defaults);persist();renderHome();fillEditor()}
+renderHome();
+
+const youtubeMusicPanel=document.getElementById("youtubeMusicPanel");
+const youtubeFrameWrap=document.getElementById("youtubeFrameWrap");
+let soundOn=false;
+function updateMusicButtons(){const b=document.getElementById("soundBtn");b.textContent="♫";b.setAttribute("aria-label",soundOn?"關閉 YouTube 音樂播放器":"開啟 YouTube 音樂播放器");b.title=soundOn?"關閉 YouTube 音樂播放器":"開啟 YouTube 音樂播放器";b.setAttribute("aria-pressed",String(soundOn));b.setAttribute("aria-expanded",String(soundOn))}
+function toggleSound(){
+ if(soundOn){youtubeFrameWrap.replaceChildren();youtubeMusicPanel.hidden=true;soundOn=false;updateMusicButtons();return}
+ const frame=document.createElement("iframe");
+ frame.src="https://www.youtube.com/embed/CKhLVPQ4Xhk?autoplay=1&playsinline=1&rel=0";
+ frame.title="夢の彼方 - HYPNOSISMIC 官方 YouTube 影片";
+ frame.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+ frame.referrerPolicy="strict-origin-when-cross-origin";
+ frame.allowFullscreen=true;
+ youtubeFrameWrap.replaceChildren(frame);
+ youtubeMusicPanel.hidden=false;soundOn=true;updateMusicButtons();
+}
+</script>
+</body>
+</html>
